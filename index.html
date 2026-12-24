@@ -3,26 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arin Gopakumar - Computer Science at UC Berkeley | AI/ML Engineer &amp; Founder</title>
+    <title>Arin Gopakumar · Computer Science, UC Berkeley</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Arin Gopakumar is a Computer Science student at UC Berkeley building AI systems across machine learning research and startups, from wildfire prediction and clinical ML to multi-agent research automation.">
-    <meta name="keywords" content="Arin Gopakumar, UC Berkeley, Computer Science, Machine Learning, AI Research, AI Engineer, Startup Founder, Algoverse AI, Duke University, Harvard Medical School, Linden, The Sports Market">
+    <meta name="description" content="Arin Gopakumar is a computer science student at UC Berkeley working on graph representation learning and state-space sequence models for environmental forecasting and clinical prediction.">
     <meta name="author" content="Arin Gopakumar">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://aringopakumar.github.io/">
+    <link rel="canonical" href="https://aringopakumar.com/">
+    <meta name="theme-color" content="#fdfdfc" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
 
     <!-- Open Graph / Social Media Meta Tags -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://aringopakumar.github.io/">
-    <meta property="og:title" content="Arin Gopakumar - Computer Science at UC Berkeley | AI/ML Engineer & Founder">
-    <meta property="og:description" content="Computer Science student at UC Berkeley building AI systems across machine learning research and startups.">
+    <meta property="og:url" content="https://aringopakumar.com/">
+    <meta property="og:title" content="Arin Gopakumar">
+    <meta property="og:description" content="Computer science at UC Berkeley. Graph representation learning and state-space sequence models for environmental forecasting and clinical prediction.">
+    <meta property="og:image" content="https://aringopakumar.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Arin Gopakumar, above a dot-matrix simulation of a wildfire spreading across terrain">
 
     <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:url" content="https://aringopakumar.github.io/">
-    <meta name="twitter:title" content="Arin Gopakumar - Computer Science at UC Berkeley">
-    <meta name="twitter:description" content="Computer Science student at UC Berkeley building AI systems across machine learning research and startups.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Arin Gopakumar">
+    <meta name="twitter:description" content="Computer science at UC Berkeley. Graph representation learning and state-space sequence models for environmental forecasting and clinical prediction.">
+    <meta name="twitter:image" content="https://aringopakumar.com/og-image.png">
 
     <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -37,14 +42,10 @@
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Arin Gopakumar",
-      "url": "https://aringopakumar.github.io",
-      "jobTitle": "Computer Science Student & AI/ML Engineer",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "University of California, Berkeley"
-      },
-      "alumniOf": {
-        "@type": "Organization",
+      "url": "https://aringopakumar.com/",
+      "jobTitle": "Computer Science Student",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
         "name": "University of California, Berkeley"
       },
       "sameAs": [
@@ -53,29 +54,47 @@
         "https://linkedin.com/in/aringopakumar",
         "https://x.com/aringopakumar"
       ],
-      "description": "Computer Science student at UC Berkeley building AI systems across machine learning research and startups."
+      "description": "Computer science student at UC Berkeley working on graph representation learning and state-space sequence models for environmental forecasting and clinical prediction."
     }
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;450&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+    <script src="fire.js" defer></script>
+    <script src="fit.js" defer></script>
+    <script src="theme.js" defer></script>
 </head>
 <body>
 <main class="wrap">
   <header class="masthead">
-    <h1>Arin Gopakumar</h1>
-    <p class="contact"><a href="mailto:aringopakumar@berkeley.edu">Email</a><span>·</span> <a href="https://linkedin.com/in/aringopakumar" target="_blank" rel="noopener">LinkedIn</a><span>·</span> <a href="https://scholar.google.com/citations?user=EAVZgusAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><span>·</span> <a href="https://github.com/aringopakumar" target="_blank" rel="noopener">GitHub</a><span>·</span> <a href="https://x.com/aringopakumar" target="_blank" rel="noopener">Twitter</a></p>
+    <div class="top">
+      <h1>Arin Gopakumar</h1>
+      <button class="theme" type="button" hidden>Light</button>
+    </div>
+    <nav class="links" aria-label="Contact and profiles">
+      <a href="mailto:aringopakumar@berkeley.edu">Email</a>
+      <a href="https://linkedin.com/in/aringopakumar" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=EAVZgusAAAAJ&amp;hl=en" target="_blank" rel="noopener"><span class="wide">Google&nbsp;</span>Scholar</a>
+      <a href="https://github.com/aringopakumar" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://x.com/aringopakumar" target="_blank" rel="noopener">Twitter</a>
+    </nav>
   </header>
 
+  <figure class="fig0">
+    <canvas id="fire" role="img" aria-label="Animation of a wildfire starting at one point and spreading east across a field of dots"></canvas>
+  </figure>
+
   <div class="bio">
-    <p>I'm a Computer Science student at UC Berkeley, specializing in artificial intelligence and machine learning. I'm joining Snowflake in Menlo Park as a Software Engineer Intern in Spring 2027, working on applied AI and enterprise applications. This past fall I was a Research Engineer at the California Department of Industrial Relations, on geospatial machine learning for Valley Fever risk forecasting, and over the summer a Software Engineer Intern at Solugenix, where I ran systematic benchmarks of open-source speech-to-text and text-to-speech models to determine which ones were reliable enough to ship in production-grade voice agents. My research focuses on long-range graph representation learning, state-space sequence models, and applying those methods to problems in environmental forecasting and clinical prediction.</p>
+    <p class="fit">I'm a computer science student at UC Berkeley. In spring 2027 I'm joining Snowflake in Menlo Park as a software engineer intern, where I'll be working on applied AI and enterprise applications. This past fall I was a research engineer at the California Department of Industrial Relations, focused on geospatial machine learning for Valley Fever risk forecasting. Before that, I spent the summer as a software engineer intern at Solugenix, where I ran systematic benchmarks of open-source speech-to-text and text-to-speech models to determine which were reliable enough to use in production voice agents.</p>
+    <p class="fit">My research focuses on long-range graph representation learning and state-space sequence models, and on applying those methods to environmental forecasting and clinical prediction. Recently that has meant WildfireSpreadBench, where we show that the choice of metric decides which wildfire-spread model wins, and HOPPER, which lets graph sequence models learn which hops to read instead of having them fixed by hand.</p>
   </div>
 
   <h2>Publications</h2>
   <ol class="pubs">
-    <li><a class="thumb" href="https://arxiv.org/abs/2609.22191" target="_blank" rel="noopener"><img src="thumbs/wildfire.webp" alt="Observed next-day fire perimeter beside the BCE U-Net prediction, which covers 2.1 times the observed area" loading="lazy" width="900" height="439"></a><div><a class="t" href="https://arxiv.org/abs/2609.22191" target="_blank" rel="noopener">WildfireSpreadBench: The Metric Decides the Model in Wildfire Spread Prediction</a><span class="au"><b>Arin Gopakumar</b>, Marco Pannozzo</span><span class="ve">NeurIPS 2026 | Tackling Climate Change with ML Workshop (Spotlight)</span></div></li>
+    <li id="wildfirespreadbench"><a class="thumb" href="https://arxiv.org/abs/2609.22191" target="_blank" rel="noopener"><img src="thumbs/wildfire.webp" alt="Observed next-day fire perimeter beside the BCE U-Net prediction, which covers 2.1 times the observed area" loading="lazy" width="900" height="439"></a><div><a class="t" href="https://arxiv.org/abs/2609.22191" target="_blank" rel="noopener">WildfireSpreadBench: The Metric Decides the Model in Wildfire Spread Prediction</a><span class="au"><b>Arin Gopakumar</b>, Marco Pannozzo</span><span class="ve"><a href="https://neurips.cc/virtual/2026/loc/sydney/174632" target="_blank" rel="noopener">NeurIPS 2026</a> | Tackling Climate Change with ML Workshop</span></div></li>
     <li><a class="thumb" href="https://arxiv.org/abs/2608.09031" target="_blank" rel="noopener"><img src="thumbs/hopper.webp" alt="Diagram contrasting fixed hop-sequence extraction with the HOPPER learned extractor" loading="lazy" width="900" height="490"></a><div><a class="t" href="https://arxiv.org/abs/2608.09031" target="_blank" rel="noopener">HOPPER: Learnable Hop Extraction for Linearized Graph Sequence Models</a><span class="au">Isuru Herath, <b>Arin Gopakumar</b>, Sharan Sahu</span><span class="ve">arXiv Preprint | August 2026</span></div></li>
     <li><a class="thumb" href="vasoplegia-tensor-lab-poster.pdf" target="_blank" rel="noopener"><img src="thumbs/vasoplegia.webp" alt="Conference poster: Risk Factors, Predictors, and Outcomes of Post-Cardiopulmonary Bypass Vasoplegia" loading="lazy" width="1100" height="825"></a><div><a class="t" href="vasoplegia-tensor-lab-poster.pdf" target="_blank" rel="noopener">Risk Factors, Predictors, and Outcomes of Post-Cardiopulmonary Bypass Vasoplegia: Regression and Machine Learning Approaches</a><span class="au">Makenzie Higgins, <b>Arin Gopakumar</b>, Gabrielle Callwood-Jackson, Brittney Williams</span><span class="ve">49th Medical Student Research Day | UMD School of Medicine (Poster)</span></div></li>
     <li><a class="thumb" href="https://icml.cc/virtual/2025/50706" target="_blank" rel="noopener"><img src="thumbs/valleyfever.webp" alt="Convolutional network architecture with dilated convolution branches and dense layers" loading="lazy" width="900" height="369"></a><div><a class="t" href="https://icml.cc/virtual/2025/50706" target="_blank" rel="noopener">A CNN-Based Framework for Forecasting Valley Fever Risk via Dust Detection in Arizona: A Proof of Concept</a><span class="au"><b>Arin Gopakumar</b></span><span class="ve">ICML 2025 | NewInML Affinity Event (Poster)</span></div></li>
