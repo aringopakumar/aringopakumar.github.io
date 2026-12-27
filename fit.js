@@ -73,8 +73,15 @@
     paras.forEach(fit);
   }
 
-  document.fonts.ready.then(() => {
+  // Fit as soon as the paragraphs' own font is ready (not every font on the page), then
+  // show them. The page hides .fit paragraphs until then, so nobody sees the ragged version.
+  function start() {
     run();
+    document.documentElement.classList.remove('fitting');
     new ResizeObserver(run).observe(paras[0].parentElement);
-  });
+  }
+  const cs = getComputedStyle(paras[0]);
+  const font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  if (!document.fonts || document.fonts.check(font)) start();
+  else document.fonts.load(font).then(start, start);
 })();
